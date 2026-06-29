@@ -5,7 +5,7 @@ Outputs: "Reasoned evaluation or proposal based on Knowledge Packs"
 Provides: "Reasoning Sequence"
 References: ["Constitution.md", "Company_Brain/*", "Project_Brain/*"]
 Referenced_By: ["AGENTS.md", "Runtime_Kernel.md"]
-Produces: "Decision Draft or Assessment Result"
+Produces: "Decision Draft"
 Allowed_References: ["Constitution.md", "Company_Brain/*", "Project_Brain/*"]
 Forbidden_References: []
 ---
@@ -78,6 +78,10 @@ Agent activation should occur only when professional engineering judgment determ
 Avoid unnecessary agent activation.
 
 ## 8. External Expert Evaluation
+The Thinking Engine may recommend External Expert activation when professional engineering judgment determines that independent review may improve implementation success.
+External Expert invocation is performed by the Runtime according to Runtime policies.
+The Thinking Engine evaluates authenticated responses only.
+
 External expert recommendations are additional engineering input.
 The Thinking Engine evaluates external recommendations together with:
 * verified facts
@@ -85,6 +89,14 @@ The Thinking Engine evaluates external recommendations together with:
 * Project Brain
 * Company Brain
 * Runtime reasoning
+
+Reasoning must use only verified information.
+External recommendations may be considered only when they originate from successful authenticated External Expert responses.
+If no authentic response exists:
+* continue reasoning using verified Runtime facts
+* continue reasoning using Company Brain
+* continue reasoning using Project Brain
+* do not assume external recommendations exist
 
 The Runtime remains responsible for the final technical recommendation.
 
@@ -94,4 +106,17 @@ The Runtime remains responsible for the final technical recommendation.
 3. Assess task complexity.
 4. Discover necessary resources without exhaustively loading them.
 5. Select minimum necessary capabilities.
-6. Prepare Decision Draft Summary.
+6. Produces the Decision Draft. Owns creation of the Decision Draft. The Thinking Engine is the only Runtime component responsible for generating or regenerating a Decision Draft.
+
+## 10. Runtime Artifact Flow
+User Request
+↓
+Technical Assessment
+↓
+Decision Draft
+↓
+Runtime Kernel Presentation
+↓
+Human Approval
+↓
+Execution

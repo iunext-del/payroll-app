@@ -51,3 +51,13 @@ Purpose:
 Execution strategy selection.
 These are Runtime behaviors.
 They are not Runtime Resources.
+
+## External Resources
+
+External Expert Claude Skill
+Location:
+`/Users/han/.gemini/config/plugins/external-expert/skills/external-expert-claude/`
+Purpose:
+Generic Claude API client.
+Use When:
+The Runtime decides that Claude access is needed through External Expert Collaboration or when a user explicitly requests Claude.
