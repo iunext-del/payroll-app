@@ -12,6 +12,9 @@ Knowledge Packs
 Agents
 → Company_Brain/Agents/
 
+Orchestration
+→ Company_Brain/Orchestration/
+
 ## Design Agents
 Purpose:
 Specialized agents for modern product design, user experience, interaction quality, accessibility, and overall product quality.
