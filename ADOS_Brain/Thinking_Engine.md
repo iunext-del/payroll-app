@@ -3,11 +3,11 @@ Purpose: "HOW Runtime reasons. Contains only the reasoning sequence."
 Inputs: "Assessment Trigger from Runtime Kernel"
 Outputs: "Reasoned evaluation or proposal based on Knowledge Packs"
 Provides: "Reasoning Sequence"
-References: ["Company_Brain/*"]
-Referenced_By: ["AGENTS.md"]
+References: ["Constitution.md", "Company_Brain/*", "Project_Brain/*"]
+Referenced_By: ["AGENTS.md", "Runtime_Kernel.md"]
 Produces: "Decision Draft or Assessment Result"
-Allowed_References: ["Company_Brain/*"]
-Forbidden_References: ["Project_Brain/*", "Constitution.md"]
+Allowed_References: ["Constitution.md", "Company_Brain/*", "Project_Brain/*"]
+Forbidden_References: []
 ---
 
 # ADOS Thinking Engine

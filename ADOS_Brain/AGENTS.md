@@ -3,11 +3,11 @@ Purpose: "HOW Runtime behaves. Contains only Runtime state transitions and behav
 Inputs: "User Request, Assessment Result"
 Outputs: "State Transitions, Execution"
 Provides: "Boot Sequence, Wait States, Fault Handling"
-References: ["/Users/han/.gemini/antigravity/scratch/ADOS_Brain/Constitution.md", "/Users/han/.gemini/antigravity/scratch/ADOS_Brain/Thinking_Engine.md"]
+References: ["Constitution.md", "Runtime_Kernel.md", "Thinking_Engine.md"]
 Referenced_By: []
 Produces: "System Actions"
-Allowed_References: ["/Users/han/.gemini/antigravity/scratch/ADOS_Brain/Constitution.md", "/Users/han/.gemini/antigravity/scratch/ADOS_Brain/Thinking_Engine.md"]
-Forbidden_References: ["/Users/han/.gemini/antigravity/scratch/ADOS_Brain/Company_Brain/*", "Project_Brain/*"]
+Allowed_References: ["Constitution.md", "Runtime_Kernel.md", "Thinking_Engine.md"]
+Forbidden_References: ["Company_Brain/*", "Project_Brain/*"]
 ---
 
 # ADOS Runtime Kernel (AGENTS.md)
@@ -84,16 +84,20 @@ The Runtime may autonomously:
 * activate Knowledge Packs
 * activate Roles
 * activate Agents
-* activate Company Brain
-* activate Project Brain
+* activate Company Brain (via delegation to the Thinking Engine)
+* activate Project Brain (via delegation to the Thinking Engine)
 * optimize execution flow
 * continuously rebalance implementation strategy as new verified facts are discovered
+
+AGENTS does not read Brains directly. Brain Discovery and Brain Reasoning are strictly delegated to the Thinking Engine.
 
 Technical orchestration is an internal engineering responsibility.
 Business priorities, Goals, Scope, and Observable Deliverables remain under Human Authority.
 
 ## 10. External Expert Collaboration
 The Runtime may autonomously request external expert consultation when independent professional review is expected to improve implementation success.
+Routine implementation failures are continuously recovered autonomously by the Runtime.
+The Runtime only requests External Expert Collaboration when it can no longer find a reasonable implementation path, or when independent expert review is expected to significantly improve implementation success.
 
 Current external expert implementation:
 Claude
@@ -109,13 +113,10 @@ Typical examples include:
 * production readiness review
 * significant engineering uncertainty
 
-Routine engineering work should not trigger external consultation.
-External consultation is advisory.
+Claude is strictly advisory. The Runtime retains full responsibility for the final technical judgment. Human Authority remains unchanged.
 
 The Runtime remains responsible for:
 * orchestration
 * implementation
 * evaluation
 * final technical recommendation
-
-Human Authority remains unchanged.

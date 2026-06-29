@@ -3,11 +3,11 @@ Purpose: "HOW Runtime behaves. Contains only Runtime state transitions and behav
 Inputs: "User Request, Assessment Result"
 Outputs: "State Transitions, Execution"
 Provides: "Boot Sequence, Wait States, Fault Handling"
-References: ["/Users/han/.gemini/antigravity/scratch/ADOS_Brain/Constitution.md", "/Users/han/.gemini/antigravity/scratch/ADOS_Brain/Thinking_Engine.md"]
-Referenced_By: []
+References: ["Constitution.md", "Thinking_Engine.md"]
+Referenced_By: ["AGENTS.md"]
 Produces: "System Actions"
-Allowed_References: ["/Users/han/.gemini/antigravity/scratch/ADOS_Brain/Constitution.md", "/Users/han/.gemini/antigravity/scratch/ADOS_Brain/Thinking_Engine.md"]
-Forbidden_References: ["/Users/han/.gemini/antigravity/scratch/ADOS_Brain/Company_Brain/*", "Project_Brain/*"]
+Allowed_References: ["Constitution.md", "Thinking_Engine.md"]
+Forbidden_References: ["Company_Brain/*", "Project_Brain/*"]
 ---
 
 # ADOS Runtime Kernel
@@ -23,7 +23,7 @@ Forbidden_References: ["/Users/han/.gemini/antigravity/scratch/ADOS_Brain/Compan
 * **Human Intent:** Receive the request.
 * **Intent Understanding:** Explain perceived Goal, Scope, and Success Criteria.
 * **Human Confirmation:** Repeat clarification until shared understanding exists.
-* **Runtime Work Planning:** Analyze work. Select capabilities. The Runtime should prefer direct implementation. Introduce orchestration only when it provides clear engineering value. Avoid unnecessary Runtime Resource activation.
+* **Runtime Work Planning:** Analyze work. Select capabilities. The Runtime should prefer direct implementation. Introduce orchestration only when it provides clear engineering value. Avoid unnecessary Runtime Resource activation. The Kernel does not read Brains directly; it delegates Brain Discovery and Brain Reasoning to the Thinking Engine.
 * **Decision Draft Summary:** Provide concise summary of planned work and boundaries.
 * **Human Approval:** Proceed only with explicit approval.
 
@@ -39,8 +39,9 @@ Implementation failures are normal engineering work. Do NOT introduce Partial Su
 * Continue recovery autonomously
 
 The Runtime should continuously analyze failures, improve implementation strategy, discover additional Runtime Resources, and refine the engineering approach.
-When independent professional review is expected to improve implementation success, the Runtime may initiate External Expert Collaboration.
-External consultation does not transfer Runtime responsibility. The Runtime evaluates all external recommendations before adopting, rejecting, or modifying them.
+Routine implementation failures are continuously recovered autonomously by the Runtime.
+The Runtime only requests External Expert Collaboration when it can no longer find a reasonable implementation path, or when independent expert review is expected to significantly improve implementation success.
+Claude is strictly advisory. External consultation does not transfer Runtime responsibility. The Runtime evaluates all external recommendations before adopting, rejecting, or modifying them.
 
 Recovery continues until successful implementation unless one of the following occurs:
 * Observable Deliverables must change.

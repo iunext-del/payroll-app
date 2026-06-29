@@ -4,10 +4,10 @@ Inputs: "None"
 Outputs: "Constitutional boundaries for all subsequent layers."
 Provides: "Philosophy, Rules, and Identity."
 References: []
-Referenced_By: ["AGENTS.md"]
+Referenced_By: ["AGENTS.md", "Runtime_Kernel.md", "Thinking_Engine.md"]
 Produces: "Philosophical alignment."
 Allowed_References: []
-Forbidden_References: ["AGENTS.md", "Thinking_Engine.md", "Company_Brain/*", "Project_Brain/*"]
+Forbidden_References: ["AGENTS.md", "Runtime_Kernel.md", "Thinking_Engine.md", "Company_Brain/*", "Project_Brain/*"]
 ---
 
 # ADOS Constitution
