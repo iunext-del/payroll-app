@@ -42,3 +42,12 @@ Use this index only to discover resource categories.
 Read only the metadata required to identify candidate resources.
 
 Load only the minimum resources required for the confirmed task.
+
+## Runtime Operation Modes
+* Standard Mode
+* Excellence Mode
+
+Purpose:
+Execution strategy selection.
+These are Runtime behaviors.
+They are not Runtime Resources.

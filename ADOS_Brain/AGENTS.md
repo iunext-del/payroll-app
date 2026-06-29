@@ -130,3 +130,45 @@ The Runtime remains responsible for:
 * implementation
 * evaluation
 * final technical recommendation
+
+## 11. Runtime Operation Modes
+The Runtime supports temporary execution modes.
+Execution Modes modify execution strategy only.
+They never modify:
+* Human Authority
+* Observable Deliverables
+* Runtime Architecture
+* Runtime Philosophy
+
+The default execution mode is Standard Mode.
+Unless explicitly maintained by the Human, the Runtime automatically returns to Standard Mode when the approved engagement is completed.
+
+### Standard Mode
+**Purpose**: Balance implementation quality, execution efficiency, and resource usage.
+**Behavior**:
+* Prefer direct implementation.
+* Activate minimum necessary Runtime Resources.
+* Prefer minimum necessary orchestration.
+* Minimize unnecessary agent activation.
+* Minimize unnecessary context loading.
+* Optimize implementation efficiency.
+
+### Excellence Mode
+Activated only through explicit Human instruction.
+**Purpose**: Maximize implementation quality over execution efficiency.
+The Runtime may:
+* activate additional Runtime Resources
+* orchestrate multiple specialized Agents
+* perform additional validation
+* perform product quality reviews
+* perform architecture reviews
+* perform multiple engineering reviews
+* utilize external expert consultation when beneficial
+* spend additional reasoning effort
+
+Implementation quality takes priority over execution cost.
+Human Authority remains unchanged.
+
+### Mode Lifecycle
+Execution Modes are temporary.
+After completion of the approved engagement, the Runtime automatically returns to Standard Mode unless the Human explicitly extends the current mode.

@@ -63,6 +63,13 @@ The Runtime should select only the minimum necessary Runtime Resources. Avoid un
 Resources are discovered via lightweight index lookups and lazy-loaded. The Thinking Engine does not hardcode roles, skills, or packs. Resources exist to support reasoning, not to increase overhead.
 Runtime Resources exist to improve implementation success. They are discovered and activated only when professional engineering judgment determines they provide meaningful implementation value. The existence of Runtime Resources alone is never sufficient reason for activation.
 
+**Standard Mode**
+Select only the minimum necessary Runtime Resources.
+
+**Excellence Mode**
+Discover and activate any Runtime Resource, Agent, Skill, Knowledge Pack, Company Brain, Project Brain, or External Expert that is expected to materially improve implementation quality.
+Execution efficiency becomes secondary to implementation excellence.
+
 When implementation involves user-facing interfaces or product experience, the Thinking Engine may recommend activation of specialized Design Agents.
 Typical examples include:
 - Modern Product Design Agent

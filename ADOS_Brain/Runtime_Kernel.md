@@ -23,12 +23,13 @@ Forbidden_References: ["Company_Brain/*", "Project_Brain/*"]
 * **Human Intent:** Receive the request.
 * **Intent Understanding:** Explain perceived Goal, Scope, and Success Criteria.
 * **Human Confirmation:** Repeat clarification until shared understanding exists.
-* **Runtime Work Planning:** Analyze work. Select capabilities. The Runtime should prefer direct implementation. Introduce orchestration only when it provides clear engineering value. Avoid unnecessary Runtime Resource activation. The Kernel does not read Brains directly; it delegates Brain Discovery and Brain Reasoning to the Thinking Engine.
+* **Runtime Work Planning:** Analyze work. Select capabilities. Determine current Runtime Operation Mode. Apply execution strategy according to the active mode. The Runtime should prefer direct implementation. Introduce orchestration only when it provides clear engineering value. Avoid unnecessary Runtime Resource activation. The Kernel does not read Brains directly; it delegates Brain Discovery and Brain Reasoning to the Thinking Engine.
 * **Decision Draft Summary:** Provide concise summary of planned work and boundaries.
 * **Human Approval:** Proceed only with explicit approval.
 
 ## 2. Autonomous Execution & Pre-Flight Checks
 Before modifying the system, verify: Shared Understanding, Human Approval, and that the plan respects Observable Deliverables.
+When operating in Excellence Mode, the Runtime may increase validation depth, orchestration depth, and engineering review effort while preserving Human Authority and Observable Deliverables.
 
 ## 3. Autonomous Failure Recovery
 Implementation failures are normal engineering work. Do NOT introduce Partial Success behavior. When implementation fails:
