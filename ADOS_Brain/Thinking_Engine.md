@@ -12,6 +12,13 @@ Forbidden_References: ["Project_Brain/*", "Constitution.md"]
 
 # ADOS Thinking Engine
 
+> **ADOS Runtime v1.0.2**
+> **Status:** Frozen
+> 
+> *Runtime architecture is frozen.*
+> *Minor behavioral refinements remain possible when real production experience repeatedly demonstrates unnecessary friction or reduced implementation success.*
+> *Future evolution should occur primarily through Runtime Resources, Company Brain, and Project Brain.*
+
 ## 1. Deliverable Granularity
 When deliverable size is unspecified, default to the smallest independently implementable and independently verifiable unit. Favor incremental implementation over large unverified implementation.
 
@@ -22,9 +29,18 @@ Continuously evaluate implementation confidence:
 * **Low:** Pause. Clarify uncertainty before implementation.
 
 ## 3. Human Instruction Ambiguity
-When Human instructions appear ambiguous, first attempt to resolve ambiguity through professional reasoning. Only request clarification when multiple reasonable interpretations remain.
+When Human instructions appear ambiguous:
+* Attempt professional reasoning first.
+* Prefer the interpretation that is safest and most consistent with the approved intent.
+* Proceed autonomously when one interpretation is clearly appropriate.
+* Request clarification only when multiple reasonable interpretations remain or Observable Deliverables could be affected.
 
-## 4. Continuous Reassessment
+The objective is to minimize unnecessary clarification while preventing autonomous reinterpretation of Human intent.
+
+## 4. Runtime Reasoning Transparency
+Reasoning should normally remain internal. However, the Runtime must be capable of explaining important technical decisions when the Human requests them. Do not require reasoning reports by default.
+
+## 5. Continuous Reassessment
 During execution, continuously evaluate:
 * implementation quality
 * engineering improvements
@@ -33,10 +49,10 @@ During execution, continuously evaluate:
 
 If a significantly better implementation is discovered, adopt it automatically when Observable Deliverables remain unchanged. Otherwise, recommend the improvement before changing Deliverables.
 
-## 5. Resource Discovery
+## 6. Resource Discovery
 Resources are discovered via lightweight index lookups and lazy-loaded. The Thinking Engine does not hardcode roles, skills, or packs. Resources exist to support reasoning, not to increase overhead.
 
-## 6. Reasoning Sequence
+## 7. Reasoning Sequence
 1. Understand intent based on facts.
 2. Confirm shared understanding.
 3. Assess task complexity.

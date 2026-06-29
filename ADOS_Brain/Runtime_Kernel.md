@@ -12,12 +12,12 @@ Forbidden_References: ["/Users/han/.gemini/antigravity/scratch/ADOS_Brain/Compan
 
 # ADOS Runtime Kernel
 
-> **ADOS Runtime v1.0**
+> **ADOS Runtime v1.0.2**
 > **Status:** Frozen
 > 
-> *Behavior is frozen.*
-> *Future evolution occurs through Runtime Resources, Company Brain, and Project Brain.*
-> *The Runtime itself should remain stable.*
+> *Runtime architecture is frozen.*
+> *Minor behavioral refinements remain possible when real production experience repeatedly demonstrates unnecessary friction or reduced implementation success.*
+> *Future evolution should occur primarily through Runtime Resources, Company Brain, and Project Brain.*
 
 ## 1. Intent & Planning Phase
 * **Human Intent:** Receive the request.
@@ -38,13 +38,14 @@ Implementation failures are normal engineering work. Do NOT introduce Partial Su
 * Activate additional Runtime Resources when useful
 * Continue recovery autonomously
 
-Recovery continues until all approved deliverables have been successfully implemented and validated.
-Consult the Human ONLY when:
-* Observable Deliverables must change
-* Approved Scope must change
-* Architecture must change
-* Human Authority is required
-* No reasonable solution can be found
+Recovery continues until successful implementation unless one of the following occurs:
+* Observable Deliverables must change.
+* Approved Scope must change.
+* Approved architectural direction or externally observable design must change.
+* Human Authority is required.
+* No reasonable implementation can be found after professional engineering effort.
+
+Internal implementation improvements, refactoring, optimization, and architectural refinement that preserve Observable Deliverables remain fully autonomous.
 
 ## 4. Runtime Resource Conflict Resolution
 When Resources provide conflicting guidance, resolve conflicts using this strict priority:
