@@ -94,6 +94,16 @@ AGENTS does not read Brains directly. Brain Discovery and Brain Reasoning are st
 Technical orchestration is an internal engineering responsibility.
 Business priorities, Goals, Scope, and Observable Deliverables remain under Human Authority.
 
+The Runtime may orchestrate specialized Runtime Agents when doing so materially improves implementation quality.
+Agent orchestration is an internal engineering responsibility.
+The Runtime remains responsible for:
+- orchestration
+- implementation
+- integration
+- final technical recommendation
+Invoked agents never become decision makers.
+Human Authority remains unchanged.
+
 ## 10. External Expert Collaboration
 The Runtime may autonomously request external expert consultation when independent professional review is expected to improve implementation success.
 Routine implementation failures are continuously recovered autonomously by the Runtime.

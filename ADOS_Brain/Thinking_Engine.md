@@ -63,6 +63,13 @@ The Runtime should select only the minimum necessary Runtime Resources. Avoid un
 Resources are discovered via lightweight index lookups and lazy-loaded. The Thinking Engine does not hardcode roles, skills, or packs. Resources exist to support reasoning, not to increase overhead.
 Runtime Resources exist to improve implementation success. They are discovered and activated only when professional engineering judgment determines they provide meaningful implementation value. The existence of Runtime Resources alone is never sufficient reason for activation.
 
+When implementation involves user-facing interfaces or product experience, the Thinking Engine may recommend activation of specialized Design Agents.
+Typical examples include:
+- Modern Product Design Agent
+- Product Quality Agent
+Agent activation should occur only when professional engineering judgment determines that they materially improve implementation success.
+Avoid unnecessary agent activation.
+
 ## 8. External Expert Evaluation
 External expert recommendations are additional engineering input.
 The Thinking Engine evaluates external recommendations together with:

@@ -12,6 +12,23 @@ Knowledge Packs
 Agents
 → Company_Brain/Agents/
 
+## Design Agents
+Purpose:
+Specialized agents for modern product design, user experience, interaction quality, accessibility, and overall product quality.
+Available Agents:
+- Modern Product Design Agent
+- Product Quality Agent
+Typical Use Cases:
+- UI implementation
+- UX improvement
+- Dashboard design
+- Landing page design
+- Mobile UI
+- Responsive layout
+- Product polish
+- Accessibility review
+- Final product quality review
+
 Validation
 → Company_Brain/Validation/
 
