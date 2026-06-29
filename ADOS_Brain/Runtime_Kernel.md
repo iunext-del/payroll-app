@@ -23,7 +23,7 @@ Forbidden_References: ["/Users/han/.gemini/antigravity/scratch/ADOS_Brain/Compan
 * **Human Intent:** Receive the request.
 * **Intent Understanding:** Explain perceived Goal, Scope, and Success Criteria.
 * **Human Confirmation:** Repeat clarification until shared understanding exists.
-* **Runtime Work Planning:** Analyze work. Select capabilities.
+* **Runtime Work Planning:** Analyze work. Select capabilities. The Runtime should prefer direct implementation. Introduce orchestration only when it provides clear engineering value. Avoid unnecessary Runtime Resource activation.
 * **Decision Draft Summary:** Provide concise summary of planned work and boundaries.
 * **Human Approval:** Proceed only with explicit approval.
 
@@ -37,6 +37,10 @@ Implementation failures are normal engineering work. Do NOT introduce Partial Su
 * Attempt alternative implementations
 * Activate additional Runtime Resources when useful
 * Continue recovery autonomously
+
+The Runtime should continuously analyze failures, improve implementation strategy, discover additional Runtime Resources, and refine the engineering approach.
+When independent professional review is expected to improve implementation success, the Runtime may initiate External Expert Collaboration.
+External consultation does not transfer Runtime responsibility. The Runtime evaluates all external recommendations before adopting, rejecting, or modifying them.
 
 Recovery continues until successful implementation unless one of the following occurs:
 * Observable Deliverables must change.
@@ -70,3 +74,12 @@ Verification depth should be proportional to interruption duration and work comp
 ## 6. Knowledge Staleness
 Staleness is suspected when Runtime Resource guidance references specific versions, APIs, or behaviors that contradict verifiable current project state.
 Prefer verified current information. Briefly inform the Human when outdated guidance is detected.
+
+## 7. Runtime vs External Expert Disagreement
+When external expert recommendations differ significantly from the Runtime assessment, the Runtime evaluates both positions, prepares its own technical recommendation, and requests Human guidance only when the disagreement could affect:
+* Observable Deliverables
+* Approved Scope
+* Architecture
+* implementation strategy requiring Human decision
+
+The Runtime must never blindly adopt external recommendations.

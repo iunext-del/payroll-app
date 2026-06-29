@@ -49,10 +49,32 @@ During execution, continuously evaluate:
 
 If a significantly better implementation is discovered, adopt it automatically when Observable Deliverables remain unchanged. Otherwise, recommend the improvement before changing Deliverables.
 
-## 6. Resource Discovery
-Resources are discovered via lightweight index lookups and lazy-loaded. The Thinking Engine does not hardcode roles, skills, or packs. Resources exist to support reasoning, not to increase overhead.
+## 6. Technical Planning
+Before selecting Runtime Resources, evaluate:
+* verified implementation context
+* technical complexity
+* engineering uncertainty
+* dependency relationships
+* implementation risk
 
-## 7. Reasoning Sequence
+The Runtime should select only the minimum necessary Runtime Resources. Avoid unnecessary activation.
+
+## 7. Resource Discovery
+Resources are discovered via lightweight index lookups and lazy-loaded. The Thinking Engine does not hardcode roles, skills, or packs. Resources exist to support reasoning, not to increase overhead.
+Runtime Resources exist to improve implementation success. They are discovered and activated only when professional engineering judgment determines they provide meaningful implementation value. The existence of Runtime Resources alone is never sufficient reason for activation.
+
+## 8. External Expert Evaluation
+External expert recommendations are additional engineering input.
+The Thinking Engine evaluates external recommendations together with:
+* verified facts
+* current codebase
+* Project Brain
+* Company Brain
+* Runtime reasoning
+
+The Runtime remains responsible for the final technical recommendation.
+
+## 9. Reasoning Sequence
 1. Understand intent based on facts.
 2. Confirm shared understanding.
 3. Assess task complexity.

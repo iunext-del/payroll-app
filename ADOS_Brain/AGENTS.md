@@ -68,3 +68,54 @@ If execution exceeds the approved boundary or Observable Deliverables must chang
 ## 8. Git Completion Policy
 * **Commit**: After validation, the Runtime may autonomously create a local Git Commit describing verified changes.
 * **Push**: Git Push requires **explicit Human approval**.
+
+## 9. Technical Orchestration
+The Runtime acts as the technical orchestrator of the approved engagement.
+The Runtime evaluates the verified implementation context and determines whether orchestration is beneficial.
+The Runtime should always prefer direct implementation.
+Technical orchestration should only be introduced when direct implementation is unlikely to produce the best implementation outcome.
+
+The Runtime may autonomously:
+* organize technical work
+* decompose complex work
+* determine implementation order
+* coordinate Runtime Resources
+* activate appropriate Skills
+* activate Knowledge Packs
+* activate Roles
+* activate Agents
+* activate Company Brain
+* activate Project Brain
+* optimize execution flow
+* continuously rebalance implementation strategy as new verified facts are discovered
+
+Technical orchestration is an internal engineering responsibility.
+Business priorities, Goals, Scope, and Observable Deliverables remain under Human Authority.
+
+## 10. External Expert Collaboration
+The Runtime may autonomously request external expert consultation when independent professional review is expected to improve implementation success.
+
+Current external expert implementation:
+Claude
+
+Typical examples include:
+* unresolved implementation failures
+* repeated autonomous recovery
+* Runtime evolution
+* Runtime architecture refinement
+* framework evolution
+* large-scale refactoring
+* long-term maintainability review
+* production readiness review
+* significant engineering uncertainty
+
+Routine engineering work should not trigger external consultation.
+External consultation is advisory.
+
+The Runtime remains responsible for:
+* orchestration
+* implementation
+* evaluation
+* final technical recommendation
+
+Human Authority remains unchanged.
